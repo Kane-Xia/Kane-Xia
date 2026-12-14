@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="235" viewBox="0 0 820 235" role="img" aria-label="Kane-Xia Terminal Banner">
+  <defs>
+    <style>
+      .mono {
+        font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace;
+      }
+      .title { font-size: 12px; fill: #8b949e; }
+      .prompt { font-size: 14px; fill: #3fb950; font-weight: 600; }
+      .cmd { font-size: 14px; fill: #f0f6fc; font-weight: 600; }
+      .out-primary { font-size: 15px; fill: #79c0ff; font-weight: 700; }
+      .out-text { font-size: 14px; fill: #c9d1d9; }
+      .out-muted { font-size: 14px; fill: #8b949e; }
+    </style>
+  </defs>
+
+  <!-- Terminal Window -->
+  <rect x="0.5" y="0.5" width="819" height="234" rx="10" fill="#0d1117" stroke="#30363d" stroke-width="1" />
+
+  <!-- Top Bar -->
+  <path d="M 1 10.5 A 9.5 9.5 0 0 1 10.5 1 L 809.5 1 A 9.5 9.5 0 0 1 819 10.5 L 819 36 L 1 36 Z" fill="#161b22" />
+  <line x1="1" y1="36" x2="819" y2="36" stroke="#30363d" stroke-width="1" />
+
+  <!-- Window Dots -->
+  <circle cx="22" cy="18.5" r="5.5" fill="#ff5f56" />
+  <circle cx="40" cy="18.5" r="5.5" fill="#ffbd2e" />
+  <circle cx="58" cy="18.5" r="5.5" fill="#27c93f" />
+
+  <!-- Window Title -->
+  <text x="410" y="22.5" text-anchor="middle" class="mono title">kane@github: ~ — zsh</text>
+
+  <!-- Line 1: whoami -->
+  <text x="26" y="68" class="mono prompt">$</text>
+  <text x="42" y="68" class="mono cmd">whoami</text>
+  <text x="26" y="90" class="mono out-primary">Kane-Xia</text>
+
+  <!-- Line 2: cat role.txt -->
+  <text x="26" y="120" class="mono prompt">$</text>
+  <text x="42" y="120" class="mono cmd">cat role.txt</text>
+  <text x="26" y="142" class="mono out-text">AI &amp; Agent Developer  |  Backend Systems Engineer</text>
+
+  <!-- Line 3: echo $STACK -->
+  <text x="26" y="172" class="mono prompt">$</text>
+  <text x="42" y="172" class="mono cmd">echo $STACK</text>
+  <text x="26" y="194" class="mono out-muted">Python · Java · LLM Agents · Linux · Docker</text>
+
+  <!-- Active Prompt + Blinking Cursor -->
+  <text x="26" y="218" class="mono prompt">$</text>
+  <rect x="42" y="206" width="8" height="15" rx="1" fill="#3fb950">
+    <animate attributeName="opacity" values="1;0;1" dur="1.1s" repeatCount="indefinite" />
+  </rect>
+</svg>
